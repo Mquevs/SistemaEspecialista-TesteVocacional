@@ -1,6 +1,7 @@
 # Sistema Especialista: Teste Vocacional
 
 Trabalho de Inteligência Artificial
+
 Entregue dia 14/12/2025
 
 Para executar o sistema especialista, é necessário ter o swi-prolog e Python instalado na sua máquina.
